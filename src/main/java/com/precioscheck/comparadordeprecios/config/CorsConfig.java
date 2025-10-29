@@ -10,7 +10,7 @@ public class CorsConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         // PERMITE a tu frontend (el origen) acceder a los endpoints bajo /api/
-        registry.addMapping("/api/**") 
+        registry.addMapping("/**") 
                 .allowedOrigins("https://emilianokj.github.io") 
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                 .allowedHeaders("*");
